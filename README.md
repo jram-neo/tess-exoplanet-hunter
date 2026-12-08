@@ -1,3 +1,7 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" alt="NASA" width="90">
+
+# TESS Exoplanet Hunter
+
 # Find a Planet in NASA's Data
 
 Python pipeline that searches NASA TESS light curves for transiting exoplanets
